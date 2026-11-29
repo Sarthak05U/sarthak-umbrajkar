@@ -1,0 +1,20 @@
+station_id,channel,start_utc,end_utc,issue,action,note
+S01,pressure_hpa,2025-03-01 00:00,2025-04-11 23:50,high-elevation pressure offset,keep,Station pressure averages -125.7 hPa vs peers due to 2913 m elevation (verified by GPS); sea-level adjusted pressure agrees within +1.2 hPa.
+S01,temp_c,2025-03-01 00:00,2025-04-11 23:50,high-elevation cold offset,keep,"Temperature averages -10.3 C vs peers, consistent with standard lapse rate (-8.3 C expected at 2913 m vs 1634 m peer median)."
+S02,metadata,2025-03-01 00:00,2025-04-11 23:50,elevated GPS checksum corruption,exclude,30/1174 NMEA sentences (2.6%) failed checksum vs 0.3% network median; discard invalid GPS frames and inspect serial wiring.
+S02,pressure_hpa,2025-03-21 17:20,2025-04-11 23:50,uncalibrated barometer step offset,correct,Elevation-adjusted pressure stepped +6.69 hPa at 2025-03-21 17:20 (post-step IQR 0.93 hPa); subtract 6.69 hPa from this interval.
+S03,temp_c,2025-03-05 14:20,2025-03-05 14:20,temperature sensor fault spike,exclude,Reading jumped to -40.0 C while local 1-h ambient median was -3.5 C (likely sensor error code).
+S03,temp_c,2025-03-12 03:40,2025-03-12 03:40,temperature sensor fault spike,exclude,Reading jumped to 85.0 C while local 1-h ambient median was 7.3 C (likely sensor error code).
+S03,temp_c,2025-03-18 06:00,2025-03-21 14:00,stuck temp_c sensor,exclude,Flatlined at 6.50 for 80.2 h (481 intervals) while peer median varied between -4.9 and 15.9.
+S03,temp_c,2025-04-02 22:10,2025-04-02 22:10,temperature sensor fault spike,exclude,Reading jumped to -40.0 C while local 1-h ambient median was 8.6 C (likely sensor error code).
+S03,temp_c,2025-04-08 09:50,2025-04-08 09:50,temperature sensor fault spike,exclude,Reading jumped to 85.0 C while local 1-h ambient median was 0.7 C (likely sensor error code).
+S04,temp_c,2025-03-17 00:00,2025-04-11 23:50,daytime solar radiation heating bias,exclude,"Sunny (GHI>500) minus night temp residual vs peers ramped +4.54 C from 2025-03-17 onward (baseline -0.12 C to +4.42 C, R2=0.65), indicating daytime radiation-shield heating bias."
+S04,rain_mm,2025-03-29 00:00,2025-04-01 23:50,clogged rain gauge,exclude,Recorded 0.0 mm across 4 wet day(s) while peers averaged 32.2 mm total (funnel blockage).
+S04,rain_mm,2025-04-02 16:10,2025-04-02 16:30,phantom rain dump,exclude,Logged 33.4 mm in 30 min while all peers recorded 0.0 mm under dry/sunny conditions (likely manual gauge clearing).
+S05,metadata,2025-03-01 00:00,2025-04-11 23:50,wrong station coordinates in metadata,correct,"Metadata coordinates (39.5700, -104.8957) differ from stable GPS median (39.7540, -104.8957) by 20.5 km; replace metadata lat/lon with GPS median."
+S05,rh_pct,2025-03-07 12:10,2025-03-07 12:10,humidity sensor saturated above 100%,exclude,RH stuck at 101-101% for 0.2 h while peer median was 91.0% (condensation/waterlogging fault).
+S05,rh_pct,2025-03-07 13:30,2025-03-11 00:00,humidity sensor saturated above 100%,exclude,RH stuck at 99-105% for 82.7 h while peer median was 58.0% (condensation/waterlogging fault).
+S06,all,2025-03-24 16:10,2025-04-11 23:50,logger clock shifted by -6.0 h,correct,GPS NMEA timestamps show logger clock offset of -21599 s across 508 fixes (raw file 2025-03-24 10:10 to 2025-04-11 17:50); add +6.0 h to all rows from the backward jump onward.
+S07,wind_kmh,2025-03-26 15:40,2025-04-11 23:50,anemometer calibration scale shift,exclude,Wind speed ratio vs peers dropped from 1.01 to 0.25 after 2025-03-26 15:40 (likely wrong sensor calibration constant); exclude until anemometer is verified.
+S08,all,2025-03-16 14:00,2025-03-18 01:30,telemetry outage,exclude,All sensor channels missing for 214 consecutive intervals (35.7 h).
+S08,all,2025-04-05 00:00,2025-04-05 23:50,exact duplicate timestamps replayed,correct,144 timestamps between 2025-04-05 00:00 and 2025-04-05 23:50 are repeated identically across all channels; drop exact duplicate rows.
