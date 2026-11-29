@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Spring Network Health Brief — March 1 to April 11, 2025</title>
+<style>
+  @page {
+    size: A4 portrait;
+    margin: 12mm 14mm;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0 auto;
+    max-width: 190mm;
+    padding: 10mm 8mm;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 9pt;
+    line-height: 1.42;
+    color: #1f2933;
+    background: #ffffff;
+  }
+  @media print {
+    body { padding: 0; max-width: none; }
+  }
+
+  /* Header */
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    border-bottom: 1.5pt solid #1f2933;
+    padding-bottom: 6pt;
+    margin-bottom: 10pt;
+  }
+  .title-block h1 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 16pt;
+    font-weight: 700;
+    margin: 0 0 2pt 0;
+    letter-spacing: -0.01em;
+    color: #102a43;
+  }
+  .title-block p {
+    margin: 0;
+    font-size: 8.5pt;
+    color: #52606d;
+  }
+  .doc-meta {
+    text-align: right;
+    font-size: 8pt;
+    color: #52606d;
+    line-height: 1.35;
+  }
+
+  /* Monday Decisions Summary */
+  .decisions {
+    display: grid;
+    grid-template-columns: 1.05fr 0.95fr;
+    gap: 10pt;
+    margin-bottom: 11pt;
+  }
+  .decision-card {
+    border: 0.75pt solid #cbd2d9;
+    border-top: 2.5pt solid #2f5d50;
+    background: #f8faf9;
+    padding: 7.5pt 9pt;
+  }
+  .decision-card.visit {
+    border-top-color: #9c4221;
+    background: #fdf9f7;
+  }
+  .decision-label {
+    font-size: 7.2pt;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: #52606d;
+    margin-bottom: 3pt;
+  }
+  .decision-card h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 10.5pt;
+    margin: 0 0 4pt 0;
+    color: #102a43;
+  }
+  .decision-card p {
+    margin: 0;
+    font-size: 8.4pt;
+    color: #334e68;
+  }
+
+  /* Section Headings */
+  h3 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 10.5pt;
+    color: #102a43;
+    margin: 10pt 0 4pt 0;
+    padding-bottom: 2pt;
+    border-bottom: 0.5pt solid #d9e2ec;
+  }
+
+  /* Station Health Matrix */
+  .legend {
+    display: flex;
+    gap: 12pt;
+    font-size: 7.6pt;
+    color: #52606d;
+    margin-bottom: 4pt;
+    flex-wrap: wrap;
+  }
+  .legend span {
+    display: inline-flex;
+    align-items: center;
+    gap: 4pt;
+  }
+  .dot {
+    width: 7pt;
+    height: 7pt;
+    border-radius: 50%;
+    display: inline-block;
+  }
+  .d-ok { background: #2f7d57; }
+  .d-fix { background: #c58218; }
+  .d-drop { background: #b83a2d; }
+
+  table.matrix {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 7.9pt;
+    margin-bottom: 5pt;
+  }
+  table.matrix th, table.matrix td {
+    border-bottom: 0.5pt solid #d9e2ec;
+    padding: 4pt 4.5pt;
+    text-align: left;
+    vertical-align: top;
+  }
+  table.matrix th {
+    font-size: 7.3pt;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: #486581;
+    border-bottom: 1pt solid #829ab1;
+    background: #f7f9fb;
+  }
+  table.matrix th.c, table.matrix td.c {
+    text-align: center;
+    white-space: nowrap;
+  }
+  .stn-name {
+    font-weight: 600;
+    color: #102a43;
+    white-space: nowrap;
+  }
+  .stn-sub {
+    display: block;
+    font-weight: 400;
+    font-size: 7pt;
+    color: #627d98;
+  }
+
+  .tag {
+    display: inline-block;
+    padding: 1pt 4.5pt;
+    border-radius: 2pt;
+    font-size: 7.1pt;
+    font-weight: 600;
+  }
+  .t-ok { background: #e6f4ec; color: #1e5b3e; }
+  .t-fix { background: #fef3dc; color: #8c5308; }
+  .t-drop { background: #fde8e6; color: #8f2419; }
+
+  .footnote {
+    font-size: 7.7pt;
+    color: #486581;
+    margin: 3pt 0 9pt 0;
+  }
+
+  /* Bottom two-column layout: Adjustments + Technician Card */
+  .bottom-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.05fr;
+    gap: 12pt;
+    align-items: start;
+  }
+
+  ul.clean-list {
+    margin: 4pt 0 0 0;
+    padding-left: 13pt;
+    font-size: 8.1pt;
+    color: #334e68;
+  }
+  ul.clean-list li {
+    margin-bottom: 4.5pt;
+  }
+  ul.clean-list strong {
+    color: #102a43;
+  }
+
+  .dispatch-box {
+    border: 0.75pt solid #d9b8a8;
+    background: #fdf9f7;
+    padding: 7.5pt 9.5pt;
+  }
+  .dispatch-box h4 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 9.8pt;
+    color: #7b341e;
+    margin: 0 0 4pt 0;
+  }
+  .dispatch-box p {
+    font-size: 8.1pt;
+    margin: 0 0 5pt 0;
+    color: #334e68;
+  }
+  ol.steps {
+    margin: 0;
+    padding-left: 14pt;
+    font-size: 8.1pt;
+    color: #1f2933;
+  }
+  ol.steps li {
+    margin-bottom: 3.5pt;
+  }
+  .runner-up {
+    margin-top: 5.5pt;
+    padding-top: 4.5pt;
+    border-top: 0.5pt dashed #d9b8a8;
+    font-size: 7.7pt;
+    color: #52606d;
+  }
+
+  footer {
+    margin-top: 8pt;
+    padding-top: 4pt;
+    border-top: 0.5pt solid #d9e2ec;
+    display: flex;
+    justify-content: space-between;
+    font-size: 7.3pt;
+    color: #627d98;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="title-block">
+    <h1>Ridgeline Weather Network — Spring Health Brief</h1>
+    <p>Six-week quality review for the Spring Climate Summary &amp; next week's technician visit</p>
+  </div>
+  <div class="doc-meta">
+    <strong>Period reviewed:</strong> Mar 1 – Apr 11, 2025<br />
+    <strong>Stations:</strong> 8 of 8 reporting (every 10 min)
+  </div>
+</header>
+
+<section class="decisions">
+  <div class="decision-card">
+    <div class="decision-label">Decision 1 · Spring Climate Summary</div>
+    <h2>Most of the network is ready after 3 quick file fixes</h2>
+    <p>
+      Over <strong>90% of all readings are trustworthy</strong>. Once we fix three simple recording errors in the files
+      (S06's clock, S02's air-pressure offset, and S08's duplicated day), only <strong>five specific sensor periods</strong>
+      need to be left out of the spring report—listed in red below.
+    </p>
+  </div>
+  <div class="decision-card visit">
+    <div class="decision-label">Decision 2 · Technician's 1-Hour Visit</div>
+    <h2>Send the technician to S04 (Foothills Community Garden)</h2>
+    <p>
+      Fresh white paint on March 15 is causing S04's afternoon temperatures to read <strong>up to 4–5 °C too warm</strong>,
+      and the problem is worsening as spring sunlight strengthens. Fixing the temperature shield now protects our primary
+      climate record before summer.
+    </p>
+  </div>
+</section>
+
+<h3>1. What Can Go Into the Spring Climate Summary?</h3>
+<div class="legend">
+  <span><i class="dot d-ok"></i><strong>Ready</strong> — use as-is</span>
+  <span><i class="dot d-fix"></i><strong>Adjust first</strong> — usable after simple fix in file</span>
+  <span><i class="dot d-drop"></i><strong>Leave out part</strong> — omit affected dates only</span>
+</div>
+
+<table class="matrix">
+  <thead>
+    <tr>
+      <th>Station</th>
+      <th class="c">Temp</th>
+      <th class="c">Humidity</th>
+      <th class="c">Pressure</th>
+      <th class="c">Wind</th>
+      <th class="c">Rain</th>
+      <th class="c">Sunlight</th>
+      <th>Plain-English Action for Monday</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><span class="stn-name">S01 · Saddle Ridge Hut</span><span class="stn-sub">2,913 m (high mountain)</span></td>
+      <td class="c"><span class="tag t-ok">Ready*</span></td>
+      <td class="c"><span class="tag t-ok">Ready</span></td>
+      <td class="c"><span class="tag t-ok">Ready*</span></td>
+      <td class="c"><span class="tag t-ok">Ready</span></td>
+      <td class="c"><span class="tag t-ok">Ready</span></td>
+      <td class="c"><span class="tag t-ok">Ready</span></td>
+      <td><strong>Use all data.</strong> Cold temps (-10 °C cooler) and low pressure are real mountain weather, not faults.</td>
+    </tr>
+    <tr>
+      <td><span class="stn-name">S02 · North Mesa School</span><span class="stn-sub">1,623 m</span></td>
+      <td class="c"><span class="tag t-ok">Ready</span></td>
+      <td class="c"><span class="tag t-ok">Ready</span></td>
+      <td class="c"><span class="tag t-fix">Adjust</span></td>
+      <td class="c"><span class="tag t-ok">Ready</span></td>
+      <td class="c"><span class="tag t-ok">Ready</span></td>
+      <td class="c"><span class="tag t-ok">Ready</span></td>
+      <td>Subtract <strong>6.7 hPa</strong> from pressure starting Mar 21 at 11:20 AM local (spare board swap).</td>
+    </tr>
+    <tr>
+      <td><span class="stn-name">S03 · Valley Library</span><span class="stn-sub">1,523 m</span></td>
+      <td class="c"><span class="tag t-drop">Part out</span></td>
+      <td class="c"><span class="tag t-ok">Ready</span></td>
+      <td class="c"><span class="tag t-ok">Ready</span></td>
+      <td class="c"><span class="tag t-ok">Ready</span></td>
+      <td class="c"><span class="tag t-ok">Ready</span></td>
+      <td class="c"><span class="tag t-ok">Ready</span></td>
+      <td>Leave out temperature <strong>Mar 18–21</strong> (stuck at 6.5 °C for 3 days) plus 4 single-reading glitches.</td>
+    </tr>
+    <tr>
+      <td><span class="stn-name">S04 · Foothills Garden</span><span class="stn-sub">1,763 m</span></td>
+      <td class="c"><span class="tag t-drop">Part out</span></td>
+      <td class="c"><span class="tag t-ok">Ready</span></td>
+      <td class="c"><span class="tag t-ok">Ready</span></td>
+      <td class="c"><span class="tag t-ok">Ready</span></td>
+      <td class="c"><span class="tag t-drop">Part out</span></td>
+      <td class="c"><span class="tag t-ok">Ready</span></td>
+      <td>Leave out temperature from <strong>Mar 17 onward</strong> (sun overheating) and rain <strong>Mar 29–Apr 2</strong> (clog + cleaning flush).</td>
+    </tr>
+    <tr>
+      <td><span class="stn-name">S05 · Eastside Rec Centre</span><span class="stn-sub">1,644 m</span></td>
+      <td class="c"><span class="tag t-ok">Ready</span></td>
+      <td class="c"><span class="tag t-drop">Part out</span></td>
+      <td class="c"><span class="tag t-ok">Ready</span></td>
+      <td class="c"><span class="tag t-ok">Ready</span></td>
+      <td class="c"><span class="tag t-ok">Ready</span></td>
+      <td class="c"><span class="tag t-ok">Ready</span></td>
+      <td>Leave out humidity <strong>Mar 7–11</strong> (waterlogged after storm; dried out cleanly). Also fix map pin typo.</td>
+    </tr>
+    <tr>
+      <td><span class="stn-name">S06 · South Hills Fire Stn</span><span class="stn-sub">1,891 m</span></td>
+      <td class="c"><span class="tag t-fix">Adjust</span></td>
+      <td class="c"><span class="tag t-fix">Adjust</span></td>
+      <td class="c"><span class="tag t-fix">Adjust</span></td>
+      <td class="c"><span class="tag t-fix">Adjust</span></td>
+      <td class="c"><span class="tag t-fix">Adjust</span></td>
+      <td class="c"><span class="tag t-fix">Adjust</span></td>
+      <td>Add <strong>+6 hours</strong> to timestamps from Mar 24 afternoon onward (reset to local time after battery swap).</td>
+    </tr>
+    <tr>
+      <td><span class="stn-name">S07 · Riverbend Farm</span><span class="stn-sub">1,525 m</span></td>
+      <td class="c"><span class="tag t-ok">Ready</span></td>
+      <td class="c"><span class="tag t-ok">Ready</span></td>
+      <td class="c"><span class="tag t-ok">Ready</span></td>
+      <td class="c"><span class="tag t-drop">Part out</span></td>
+      <td class="c"><span class="tag t-ok">Ready</span></td>
+      <td class="c"><span class="tag t-ok">Ready</span></td>
+      <td>Leave out wind speed from <strong>Mar 26 afternoon onward</strong> (different-brand spare reads ~4× too low).</td>
+    </tr>
+    <tr>
+      <td><span class="stn-name">S08 · Plains Grange Hall</span><span class="stn-sub">1,437 m</span></td>
+      <td class="c"><span class="tag t-fix">Adjust</span></td>
+      <td class="c"><span class="tag t-fix">Adjust</span></td>
+      <td class="c"><span class="tag t-fix">Adjust</span></td>
+      <td class="c"><span class="tag t-fix">Adjust</span></td>
+      <td class="c"><span class="tag t-fix">Adjust</span></td>
+      <td class="c"><span class="tag t-fix">Adjust</span></td>
+      <td>Delete duplicate copy of <strong>Apr 5</strong>. Note 36-hour gap on <strong>Mar 16–18</strong> (SIM plan ran out).</td>
+    </tr>
+  </tbody>
+</table>
+<p class="footnote">
+  * <strong>Note on Saddle Ridge Hut (S01) &amp; Spring Storms:</strong> S01 sits 1,280 m higher than the valley schools, so its much colder temperatures and lower air pressure are completely normal. The heavy March 29–30 rainstorm (~32 mm across the valley) and windy March 14 storm were recorded across all healthy stations and should stay in the summary.
+</p>
+
+<section class="bottom-grid">
+  <div>
+    <h3>2. Four Quick Desk Fixes (No Site Visit Needed)</h3>
+    <ul class="clean-list">
+      <li><strong>S06 clock (South Hills):</strong> Shift timestamps forward by 6 hours from Mar 24 onward in the spring dataset, and ask a fire-station volunteer to switch the screen setting back to UTC.</li>
+      <li><strong>S02 barometer (North Mesa):</strong> Subtract 6.7 hPa from Mar 21 onward. The spare board is steady—just uncalibrated.</li>
+      <li><strong>S08 duplicate day (Plains Grange):</strong> Remove the repeated copy of April 5 so it is not double-counted in averages.</li>
+      <li><strong>S05 station map pin (Eastside Rec):</strong> Correct the latitude in the station list from <code>39.57</code> to <code>39.754</code> (two swapped digits placed the school 20 km south).</li>
+    </ul>
+  </div>
+
+  <div class="dispatch-box">
+    <h4>3. Technician's 1-Hour Visit: S04 (Foothills Garden)</h4>
+    <p>
+      <strong>Why S04 first:</strong> Unlike S02, S06, and S08 (fixable at a desk) or S05 (already recovered), S04 is actively
+      corrupting daily high temperatures every sunny afternoon—and the bias has grown to +4–5 °C in April.
+    </p>
+    <ol class="steps">
+      <li><strong>Check the radiation shield first (20 min):</strong> Inspect the white plates around the thermometer for wet paint clogging airflow louvers or bright paint glare off the newly painted post/fence.</li>
+      <li><strong>Clean or swap the shield (25 min):</strong> Replace painted/clogged shield plates (or shift the mount away from the white fence) and compare live readings against a handheld reference thermometer in full sun.</li>
+      <li><strong>Quick rain-gauge check (15 min):</strong> Fit a mesh leaf guard over the funnel so birds and leaves do not repeat the March 29–April 1 blockage.</li>
+    </ol>
+    <div class="runner-up">
+      <strong>Next in line (Week 2):</strong> <strong>S03 (Valley Library)</strong> to inspect/replace the intermittently failing temperature probe (or <strong>S07</strong> to check the spare wind-sensor model label and recalibrate it).
+    </div>
+  </div>
+</section>
+
+<footer>
+  <span>Prepared from 6-week station logs, GPS records, and volunteer maintenance notes.</span>
+  <span>Exact flagged timestamps are listed in <code>flags.csv</code>.</span>
+</footer>
+
+</body>
+</html>
