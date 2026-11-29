@@ -1,0 +1,912 @@
+{
+  "s06": {
+    "clock_shifts_gt_60s": [
+      {
+        "start_utc": "2025-03-24 11:00:01",
+        "end_utc": "2025-04-11 17:00:01",
+        "count": 511,
+        "median_offset_s": -21599.0,
+        "min_offset_s": -21600.0,
+        "max_offset_s": -21598.0
+      }
+    ],
+    "duplicates": {
+      "dup_rows": 72,
+      "unique_dup_timestamps": 36,
+      "min_dup_utc": "2025-03-24 10:10",
+      "max_dup_utc": "2025-03-24 16:00",
+      "identical_sets": 0,
+      "differing_sets": 36
+    }
+  },
+  "s08": {
+    "outages": [
+      {
+        "start_utc": "2025-03-16 14:00",
+        "end_utc": "2025-03-18 01:30",
+        "steps_10m": 214,
+        "hours": 35.67
+      }
+    ],
+    "duplicates": {
+      "dup_rows": 288,
+      "unique_dup_timestamps": 144,
+      "min_dup_utc": "2025-04-05 00:00",
+      "max_dup_utc": "2025-04-05 23:50",
+      "identical_sets": 144,
+      "differing_sets": 0
+    }
+  },
+  "s02": {
+    "pressure_swap": {
+      "mar21_max_step_utc": "2025-03-21 17:20",
+      "mar21_jump_hpa": 6.5,
+      "full_pre_median_hpa": -0.1,
+      "full_post_median_hpa": 6.65,
+      "net_shift_hpa": 6.75
+    },
+    "bad_nmea_count": 30
+  },
+  "s03": {
+    "spikes": [
+      {
+        "utc": "2025-03-05 14:20",
+        "temp_c": -40.0
+      },
+      {
+        "utc": "2025-03-12 03:40",
+        "temp_c": 85.0
+      },
+      {
+        "utc": "2025-04-02 22:10",
+        "temp_c": -40.0
+      },
+      {
+        "utc": "2025-04-08 09:50",
+        "temp_c": 85.0
+      }
+    ],
+    "flatlines_ge_12": [
+      {
+        "start_utc": "2025-03-18 06:00",
+        "end_utc": "2025-03-21 14:00",
+        "steps": 481,
+        "temp_c": 6.5
+      }
+    ]
+  },
+  "s04": {
+    "temp_shield_comparison": {
+      "pre_mar15": {
+        "sunny_med_diff_c": -0.55,
+        "night_med_diff_c": -0.3
+      },
+      "post_mar15": {
+        "sunny_med_diff_c": 1.35,
+        "night_med_diff_c": -0.8
+      }
+    },
+    "daily_rain_wet_days_mm": {
+      "2025-03-03": {
+        "S01": 0.6,
+        "S02": 1.0,
+        "S03": 0.0,
+        "S04": 0.0,
+        "S05": 0.0,
+        "S06": 0.0,
+        "S07": 0.8,
+        "S08": 0.0
+      },
+      "2025-03-04": {
+        "S01": 8.0,
+        "S02": 6.4,
+        "S03": 2.0,
+        "S04": 2.6,
+        "S05": 2.8,
+        "S06": 11.8,
+        "S07": 0.8,
+        "S08": 6.4
+      },
+      "2025-03-05": {
+        "S01": 1.4,
+        "S02": 0.0,
+        "S03": 0.0,
+        "S04": 0.6,
+        "S05": 0.2,
+        "S06": 0.6,
+        "S07": 0.0,
+        "S08": 0.0
+      },
+      "2025-03-06": {
+        "S01": 7.0,
+        "S02": 3.4,
+        "S03": 6.0,
+        "S04": 0.2,
+        "S05": 0.0,
+        "S06": 0.0,
+        "S07": 3.0,
+        "S08": 2.6
+      },
+      "2025-03-07": {
+        "S01": 2.8,
+        "S02": 5.2,
+        "S03": 2.2,
+        "S04": 4.0,
+        "S05": 10.2,
+        "S06": 0.0,
+        "S07": 0.8,
+        "S08": 4.8
+      },
+      "2025-03-08": {
+        "S01": 0.2,
+        "S02": 0.0,
+        "S03": 0.0,
+        "S04": 0.6,
+        "S05": 0.0,
+        "S06": 1.2,
+        "S07": 0.0,
+        "S08": 0.0
+      },
+      "2025-03-13": {
+        "S01": 0.4,
+        "S02": 0.0,
+        "S03": 0.0,
+        "S04": 0.0,
+        "S05": 0.0,
+        "S06": 0.0,
+        "S07": 0.0,
+        "S08": 0.0
+      },
+      "2025-03-14": {
+        "S01": 5.0,
+        "S02": 4.0,
+        "S03": 7.8,
+        "S04": 8.0,
+        "S05": 3.2,
+        "S06": 3.8,
+        "S07": 9.8,
+        "S08": 4.0
+      },
+      "2025-03-15": {
+        "S01": 0.4,
+        "S02": 0.0,
+        "S03": 0.0,
+        "S04": 0.0,
+        "S05": 0.0,
+        "S06": 0.0,
+        "S07": 0.0,
+        "S08": 0.0
+      },
+      "2025-03-16": {
+        "S01": 0.2,
+        "S02": 0.0,
+        "S03": 0.0,
+        "S04": 0.0,
+        "S05": 0.0,
+        "S06": 0.0,
+        "S07": 0.0,
+        "S08": 0.0
+      },
+      "2025-03-17": {
+        "S01": 0.2,
+        "S02": 0.0,
+        "S03": 0.0,
+        "S04": 0.0,
+        "S05": 0.0,
+        "S06": 0.0,
+        "S07": 0.0,
+        "S08": null
+      },
+      "2025-03-18": {
+        "S01": 1.6,
+        "S02": 0.4,
+        "S03": 1.4,
+        "S04": 0.8,
+        "S05": 0.4,
+        "S06": 0.0,
+        "S07": 0.4,
+        "S08": 1.0
+      },
+      "2025-03-19": {
+        "S01": 3.0,
+        "S02": 0.8,
+        "S03": 1.0,
+        "S04": 4.2,
+        "S05": 2.2,
+        "S06": 4.8,
+        "S07": 0.8,
+        "S08": 1.0
+      },
+      "2025-03-21": {
+        "S01": 0.4,
+        "S02": 0.0,
+        "S03": 0.0,
+        "S04": 0.0,
+        "S05": 0.0,
+        "S06": 0.0,
+        "S07": 0.0,
+        "S08": 0.0
+      },
+      "2025-03-22": {
+        "S01": 3.4,
+        "S02": 0.0,
+        "S03": 0.0,
+        "S04": 0.0,
+        "S05": 0.6,
+        "S06": 1.2,
+        "S07": 0.0,
+        "S08": 0.0
+      },
+      "2025-03-23": {
+        "S01": 2.6,
+        "S02": 0.2,
+        "S03": 0.0,
+        "S04": 0.2,
+        "S05": 0.0,
+        "S06": 0.0,
+        "S07": 0.0,
+        "S08": 0.0
+      },
+      "2025-03-24": {
+        "S01": 0.0,
+        "S02": 0.0,
+        "S03": 0.0,
+        "S04": 0.0,
+        "S05": 0.0,
+        "S06": 0.4,
+        "S07": 0.0,
+        "S08": 0.0
+      },
+      "2025-03-27": {
+        "S01": 0.6,
+        "S02": 0.0,
+        "S03": 0.0,
+        "S04": 0.0,
+        "S05": 0.0,
+        "S06": 0.0,
+        "S07": 0.0,
+        "S08": 0.0
+      },
+      "2025-03-28": {
+        "S01": 0.0,
+        "S02": 0.0,
+        "S03": 0.0,
+        "S04": 0.0,
+        "S05": 0.0,
+        "S06": 0.4,
+        "S07": 0.0,
+        "S08": 0.0
+      },
+      "2025-03-29": {
+        "S01": 19.8,
+        "S02": 21.2,
+        "S03": 18.6,
+        "S04": 0.0,
+        "S05": 13.0,
+        "S06": 17.4,
+        "S07": 18.4,
+        "S08": 13.8
+      },
+      "2025-03-30": {
+        "S01": 6.2,
+        "S02": 13.4,
+        "S03": 12.0,
+        "S04": 0.0,
+        "S05": 12.0,
+        "S06": 5.4,
+        "S07": 7.8,
+        "S08": 10.8
+      },
+      "2025-03-31": {
+        "S01": 0.2,
+        "S02": 1.2,
+        "S03": 0.0,
+        "S04": 0.0,
+        "S05": 6.2,
+        "S06": 0.0,
+        "S07": 1.4,
+        "S08": 3.0
+      },
+      "2025-04-01": {
+        "S01": 6.2,
+        "S02": 7.8,
+        "S03": 0.0,
+        "S04": 0.0,
+        "S05": 0.8,
+        "S06": 4.0,
+        "S07": 2.2,
+        "S08": 1.4
+      },
+      "2025-04-02": {
+        "S01": 0.8,
+        "S02": 1.0,
+        "S03": 0.6,
+        "S04": 33.8,
+        "S05": 0.4,
+        "S06": 0.4,
+        "S07": 0.2,
+        "S08": 1.4
+      },
+      "2025-04-03": {
+        "S01": 2.2,
+        "S02": 0.4,
+        "S03": 0.6,
+        "S04": 0.4,
+        "S05": 1.2,
+        "S06": 3.2,
+        "S07": 0.2,
+        "S08": 0.4
+      },
+      "2025-04-04": {
+        "S01": 5.4,
+        "S02": 3.0,
+        "S03": 1.4,
+        "S04": 2.4,
+        "S05": 2.4,
+        "S06": 4.0,
+        "S07": 1.4,
+        "S08": 2.2
+      },
+      "2025-04-05": {
+        "S01": 1.4,
+        "S02": 0.8,
+        "S03": 1.2,
+        "S04": 2.0,
+        "S05": 0.6,
+        "S06": 0.4,
+        "S07": 0.0,
+        "S08": 0.2
+      }
+    }
+  },
+  "s05": {
+    "rh_ge_100_spans_mar6_12": [
+      {
+        "start_utc": "2025-03-07 09:00",
+        "end_utc": "2025-03-07 09:50",
+        "steps": 6,
+        "max_rh": 100.0,
+        "peer_med_rh": 89.0
+      },
+      {
+        "start_utc": "2025-03-07 12:00",
+        "end_utc": "2025-03-07 13:00",
+        "steps": 7,
+        "max_rh": 101.0,
+        "peer_med_rh": 91.0
+      },
+      {
+        "start_utc": "2025-03-07 13:20",
+        "end_utc": "2025-03-07 15:00",
+        "steps": 11,
+        "max_rh": 101.0,
+        "peer_med_rh": 91.0
+      },
+      {
+        "start_utc": "2025-03-07 15:20",
+        "end_utc": "2025-03-07 18:50",
+        "steps": 22,
+        "max_rh": 101.0,
+        "peer_med_rh": 76.0
+      },
+      {
+        "start_utc": "2025-03-07 19:10",
+        "end_utc": "2025-03-11 00:00",
+        "steps": 462,
+        "max_rh": 105.0,
+        "peer_med_rh": 55.5
+      }
+    ],
+    "first_gt_100_utc": "2025-03-07 12:10",
+    "last_gt_100_utc": "2025-03-11 00:00",
+    "first_ge_100_utc": "2025-03-06 14:00",
+    "last_ge_100_utc": "2025-03-11 00:00"
+  },
+  "s07": {
+    "pre_median_ratio": 1.0058,
+    "post_median_ratio": 0.2584,
+    "post_slope_through_origin": 0.2912,
+    "post_ols_slope": 0.3217,
+    "post_ols_intercept": -0.2981,
+    "post_ols_r2": 0.3135,
+    "ref_ms_to_kmh_factor": 0.2778,
+    "mar26_14_19_10min": {
+      "2025-03-26 14:00": {
+        "s07": 5.0,
+        "peer_med": 6.65,
+        "ratio": 0.752
+      },
+      "2025-03-26 14:10": {
+        "s07": 6.8,
+        "peer_med": 6.25,
+        "ratio": 1.088
+      },
+      "2025-03-26 14:20": {
+        "s07": 6.7,
+        "peer_med": 4.8,
+        "ratio": 1.396
+      },
+      "2025-03-26 14:30": {
+        "s07": 5.2,
+        "peer_med": 4.9,
+        "ratio": 1.061
+      },
+      "2025-03-26 14:40": {
+        "s07": 4.0,
+        "peer_med": 3.7,
+        "ratio": 1.081
+      },
+      "2025-03-26 14:50": {
+        "s07": 4.6,
+        "peer_med": 4.5,
+        "ratio": 1.022
+      },
+      "2025-03-26 15:00": {
+        "s07": 3.3,
+        "peer_med": 3.05,
+        "ratio": 1.082
+      },
+      "2025-03-26 15:10": {
+        "s07": 2.7,
+        "peer_med": 3.2,
+        "ratio": 0.844
+      },
+      "2025-03-26 15:20": {
+        "s07": 2.1,
+        "peer_med": 2.8,
+        "ratio": 0.75
+      },
+      "2025-03-26 15:30": {
+        "s07": 2.3,
+        "peer_med": 2.9,
+        "ratio": 0.793
+      },
+      "2025-03-26 15:40": {
+        "s07": 0.3,
+        "peer_med": 3.35,
+        "ratio": 0.09
+      },
+      "2025-03-26 15:50": {
+        "s07": 0.4,
+        "peer_med": 2.7,
+        "ratio": 0.148
+      },
+      "2025-03-26 16:00": {
+        "s07": 0.2,
+        "peer_med": 3.1,
+        "ratio": 0.065
+      },
+      "2025-03-26 16:10": {
+        "s07": 0.3,
+        "peer_med": 3.75,
+        "ratio": 0.08
+      },
+      "2025-03-26 16:20": {
+        "s07": 0.4,
+        "peer_med": 3.4,
+        "ratio": 0.118
+      },
+      "2025-03-26 16:30": {
+        "s07": 0.4,
+        "peer_med": 2.85,
+        "ratio": 0.14
+      },
+      "2025-03-26 16:40": {
+        "s07": 0.7,
+        "peer_med": 3.0,
+        "ratio": 0.233
+      },
+      "2025-03-26 16:50": {
+        "s07": 0.6,
+        "peer_med": 3.15,
+        "ratio": 0.19
+      },
+      "2025-03-26 17:00": {
+        "s07": 0.8,
+        "peer_med": 3.65,
+        "ratio": 0.219
+      },
+      "2025-03-26 17:10": {
+        "s07": 0.8,
+        "peer_med": 2.8,
+        "ratio": 0.286
+      },
+      "2025-03-26 17:20": {
+        "s07": 1.0,
+        "peer_med": 3.05,
+        "ratio": 0.328
+      },
+      "2025-03-26 17:30": {
+        "s07": 1.1,
+        "peer_med": 2.8,
+        "ratio": 0.393
+      },
+      "2025-03-26 17:40": {
+        "s07": 2.0,
+        "peer_med": 3.3,
+        "ratio": 0.606
+      },
+      "2025-03-26 17:50": {
+        "s07": 1.4,
+        "peer_med": 3.95,
+        "ratio": 0.354
+      },
+      "2025-03-26 18:00": {
+        "s07": 1.6,
+        "peer_med": 3.8,
+        "ratio": 0.421
+      },
+      "2025-03-26 18:10": {
+        "s07": 2.2,
+        "peer_med": 4.5,
+        "ratio": 0.489
+      },
+      "2025-03-26 18:20": {
+        "s07": 1.5,
+        "peer_med": 4.9,
+        "ratio": 0.306
+      },
+      "2025-03-26 18:30": {
+        "s07": 1.6,
+        "peer_med": 5.1,
+        "ratio": 0.314
+      },
+      "2025-03-26 18:40": {
+        "s07": 1.9,
+        "peer_med": 4.7,
+        "ratio": 0.404
+      },
+      "2025-03-26 18:50": {
+        "s07": 2.2,
+        "peer_med": 5.5,
+        "ratio": 0.4
+      },
+      "2025-03-26 19:00": {
+        "s07": 2.5,
+        "peer_med": 5.1,
+        "ratio": 0.49
+      }
+    }
+  },
+  "s01": {
+    "daily_snow_check": [
+      {
+        "date": "2025-03-01",
+        "s01_day_ghi_med": 579.0,
+        "peer_day_ghi_med": 523.0,
+        "day_ghi_ratio": 1.107,
+        "s01_wind_med": 9.9,
+        "peer_wind_med": 7.0,
+        "s01_temp_med": -6.7,
+        "temp_diff_vs_peers": -7.95,
+        "s01_rain_sum": 0.0,
+        "peer_rain_sum": 0.0
+      },
+      {
+        "date": "2025-03-02",
+        "s01_day_ghi_med": 524.0,
+        "peer_day_ghi_med": 483.0,
+        "day_ghi_ratio": 1.085,
+        "s01_wind_med": 4.2,
+        "peer_wind_med": 6.8,
+        "s01_temp_med": -3.9,
+        "temp_diff_vs_peers": -9.45,
+        "s01_rain_sum": 0.0,
+        "peer_rain_sum": 0.0
+      },
+      {
+        "date": "2025-03-03",
+        "s01_day_ghi_med": 554.5,
+        "peer_day_ghi_med": 423.0,
+        "day_ghi_ratio": 1.311,
+        "s01_wind_med": 7.95,
+        "peer_wind_med": 7.6,
+        "s01_temp_med": -1.4,
+        "temp_diff_vs_peers": -8.25,
+        "s01_rain_sum": 0.6,
+        "peer_rain_sum": 0.0
+      },
+      {
+        "date": "2025-03-04",
+        "s01_day_ghi_med": 295.0,
+        "peer_day_ghi_med": 429.0,
+        "day_ghi_ratio": 0.688,
+        "s01_wind_med": 16.0,
+        "peer_wind_med": 22.15,
+        "s01_temp_med": -5.4,
+        "temp_diff_vs_peers": -10.1,
+        "s01_rain_sum": 8.0,
+        "peer_rain_sum": 2.2
+      },
+      {
+        "date": "2025-03-29",
+        "s01_day_ghi_med": 461.0,
+        "peer_day_ghi_med": 354.0,
+        "day_ghi_ratio": 1.302,
+        "s01_wind_med": 7.3,
+        "peer_wind_med": 6.25,
+        "s01_temp_med": 0.6,
+        "temp_diff_vs_peers": -8.6,
+        "s01_rain_sum": 19.8,
+        "peer_rain_sum": 11.8
+      },
+      {
+        "date": "2025-03-30",
+        "s01_day_ghi_med": 606.5,
+        "peer_day_ghi_med": 352.0,
+        "day_ghi_ratio": 1.723,
+        "s01_wind_med": 10.25,
+        "peer_wind_med": 4.95,
+        "s01_temp_med": -2.1,
+        "temp_diff_vs_peers": -6.3,
+        "s01_rain_sum": 6.2,
+        "peer_rain_sum": 7.2
+      },
+      {
+        "date": "2025-03-31",
+        "s01_day_ghi_med": 407.0,
+        "peer_day_ghi_med": 382.0,
+        "day_ghi_ratio": 1.065,
+        "s01_wind_med": 12.55,
+        "peer_wind_med": 4.4,
+        "s01_temp_med": -4.65,
+        "temp_diff_vs_peers": -9.4,
+        "s01_rain_sum": 0.2,
+        "peer_rain_sum": 0.0
+      },
+      {
+        "date": "2025-04-01",
+        "s01_day_ghi_med": 427.0,
+        "peer_day_ghi_med": 376.0,
+        "day_ghi_ratio": 1.136,
+        "s01_wind_med": 9.1,
+        "peer_wind_med": 5.45,
+        "s01_temp_med": -3.5,
+        "temp_diff_vs_peers": -9.7,
+        "s01_rain_sum": 6.2,
+        "peer_rain_sum": 0.2
+      },
+      {
+        "date": "2025-04-02",
+        "s01_day_ghi_med": 610.0,
+        "peer_day_ghi_med": 551.0,
+        "day_ghi_ratio": 1.107,
+        "s01_wind_med": 18.6,
+        "peer_wind_med": 8.0,
+        "s01_temp_med": -9.45,
+        "temp_diff_vs_peers": -11.6,
+        "s01_rain_sum": 0.8,
+        "peer_rain_sum": 0.0
+      },
+      {
+        "date": "2025-04-03",
+        "s01_day_ghi_med": 294.5,
+        "peer_day_ghi_med": 243.0,
+        "day_ghi_ratio": 1.212,
+        "s01_wind_med": 6.65,
+        "peer_wind_med": 6.1,
+        "s01_temp_med": -12.75,
+        "temp_diff_vs_peers": -13.65,
+        "s01_rain_sum": 2.2,
+        "peer_rain_sum": 0.0
+      },
+      {
+        "date": "2025-04-04",
+        "s01_day_ghi_med": 315.0,
+        "peer_day_ghi_med": 255.5,
+        "day_ghi_ratio": 1.233,
+        "s01_wind_med": 10.25,
+        "peer_wind_med": 4.75,
+        "s01_temp_med": -8.25,
+        "temp_diff_vs_peers": -10.2,
+        "s01_rain_sum": 5.4,
+        "peer_rain_sum": 0.6
+      },
+      {
+        "date": "2025-04-05",
+        "s01_day_ghi_med": 468.5,
+        "peer_day_ghi_med": 451.5,
+        "day_ghi_ratio": 1.038,
+        "s01_wind_med": 5.1,
+        "peer_wind_med": 4.75,
+        "s01_temp_med": -10.6,
+        "temp_diff_vs_peers": -9.5,
+        "s01_rain_sum": 1.4,
+        "peer_rain_sum": 0.0
+      },
+      {
+        "date": "2025-04-06",
+        "s01_day_ghi_med": 506.0,
+        "peer_day_ghi_med": 561.0,
+        "day_ghi_ratio": 0.902,
+        "s01_wind_med": 11.45,
+        "peer_wind_med": 7.05,
+        "s01_temp_med": -8.75,
+        "temp_diff_vs_peers": -10.7,
+        "s01_rain_sum": 0.0,
+        "peer_rain_sum": 0.0
+      },
+      {
+        "date": "2025-04-07",
+        "s01_day_ghi_med": 639.0,
+        "peer_day_ghi_med": 619.0,
+        "day_ghi_ratio": 1.032,
+        "s01_wind_med": 13.0,
+        "peer_wind_med": 7.4,
+        "s01_temp_med": -5.15,
+        "temp_diff_vs_peers": -10.8,
+        "s01_rain_sum": 0.0,
+        "peer_rain_sum": 0.0
+      },
+      {
+        "date": "2025-04-08",
+        "s01_day_ghi_med": 625.0,
+        "peer_day_ghi_med": 511.0,
+        "day_ghi_ratio": 1.223,
+        "s01_wind_med": 16.0,
+        "peer_wind_med": 9.55,
+        "s01_temp_med": -0.15,
+        "temp_diff_vs_peers": -10.3,
+        "s01_rain_sum": 0.0,
+        "peer_rain_sum": 0.0
+      },
+      {
+        "date": "2025-04-09",
+        "s01_day_ghi_med": 653.0,
+        "peer_day_ghi_med": 612.0,
+        "day_ghi_ratio": 1.067,
+        "s01_wind_med": 21.9,
+        "peer_wind_med": 8.05,
+        "s01_temp_med": 2.5,
+        "temp_diff_vs_peers": -9.45,
+        "s01_rain_sum": 0.0,
+        "peer_rain_sum": 0.0
+      },
+      {
+        "date": "2025-04-10",
+        "s01_day_ghi_med": 652.0,
+        "peer_day_ghi_med": 594.5,
+        "day_ghi_ratio": 1.097,
+        "s01_wind_med": 11.35,
+        "peer_wind_med": 5.9,
+        "s01_temp_med": 2.1,
+        "temp_diff_vs_peers": -9.5,
+        "s01_rain_sum": 0.0,
+        "peer_rain_sum": 0.0
+      },
+      {
+        "date": "2025-04-11",
+        "s01_day_ghi_med": 667.0,
+        "peer_day_ghi_med": 621.5,
+        "day_ghi_ratio": 1.073,
+        "s01_wind_med": 8.75,
+        "peer_wind_med": 5.8,
+        "s01_temp_med": 1.8,
+        "temp_diff_vs_peers": -11.45,
+        "s01_rain_sum": 0.0,
+        "peer_rain_sum": 0.0
+      }
+    ],
+    "active_flatlines_ge_6": [
+      {
+        "channel": "temp_c",
+        "start_utc": "2025-03-29 10:00",
+        "end_utc": "2025-03-29 10:50",
+        "steps": 6,
+        "val": -1.2
+      },
+      {
+        "channel": "rh_pct",
+        "start_utc": "2025-03-01 09:20",
+        "end_utc": "2025-03-01 10:10",
+        "steps": 6,
+        "val": 59.0
+      },
+      {
+        "channel": "rh_pct",
+        "start_utc": "2025-03-07 20:30",
+        "end_utc": "2025-03-07 21:20",
+        "steps": 6,
+        "val": 40.0
+      },
+      {
+        "channel": "rh_pct",
+        "start_utc": "2025-03-21 22:50",
+        "end_utc": "2025-03-21 23:40",
+        "steps": 6,
+        "val": 45.0
+      },
+      {
+        "channel": "rh_pct",
+        "start_utc": "2025-03-29 17:30",
+        "end_utc": "2025-03-29 18:20",
+        "steps": 6,
+        "val": 45.0
+      },
+      {
+        "channel": "pressure_hpa",
+        "start_utc": "2025-03-01 12:20",
+        "end_utc": "2025-03-01 13:10",
+        "steps": 6,
+        "val": 707.6
+      },
+      {
+        "channel": "pressure_hpa",
+        "start_utc": "2025-03-06 07:00",
+        "end_utc": "2025-03-06 07:50",
+        "steps": 6,
+        "val": 704.7
+      },
+      {
+        "channel": "pressure_hpa",
+        "start_utc": "2025-03-15 21:20",
+        "end_utc": "2025-03-15 22:10",
+        "steps": 6,
+        "val": 703.0
+      },
+      {
+        "channel": "pressure_hpa",
+        "start_utc": "2025-03-28 10:30",
+        "end_utc": "2025-03-28 11:20",
+        "steps": 6,
+        "val": 702.2
+      },
+      {
+        "channel": "pressure_hpa",
+        "start_utc": "2025-03-29 03:40",
+        "end_utc": "2025-03-29 05:00",
+        "steps": 9,
+        "val": 710.0
+      },
+      {
+        "channel": "pressure_hpa",
+        "start_utc": "2025-03-30 02:30",
+        "end_utc": "2025-03-30 03:20",
+        "steps": 6,
+        "val": 707.9
+      }
+    ]
+  },
+  "high_wind_dir_check": {
+    "S01": {
+      "n_high_wind_steps": 2429,
+      "circ_median_offset_deg": 12.9,
+      "iqr_deg": 75.6
+    },
+    "S02": {
+      "n_high_wind_steps": 853,
+      "circ_median_offset_deg": -0.4,
+      "iqr_deg": 37.4
+    },
+    "S03": {
+      "n_high_wind_steps": 856,
+      "circ_median_offset_deg": 4.7,
+      "iqr_deg": 28.2
+    },
+    "S04": {
+      "n_high_wind_steps": 881,
+      "circ_median_offset_deg": 4.7,
+      "iqr_deg": 29.0
+    },
+    "S05": {
+      "n_high_wind_steps": 836,
+      "circ_median_offset_deg": 6.1,
+      "iqr_deg": 27.9
+    },
+    "S06": {
+      "n_high_wind_steps": 1260,
+      "circ_median_offset_deg": -1.3,
+      "iqr_deg": 40.7
+    },
+    "S07": {
+      "n_high_wind_steps": 879,
+      "circ_median_offset_deg": 3.6,
+      "iqr_deg": 46.8
+    },
+    "S08": {
+      "n_high_wind_steps": 1061,
+      "circ_median_offset_deg": 5.9,
+      "iqr_deg": 37.6
+    }
+  }
+}
